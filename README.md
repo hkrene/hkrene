@@ -11,7 +11,7 @@
 
 <br>
 
-[WEBSITE](https://hirwarene.xyz/) // [LINKEDIN](https://www.linkedin.com/in/hkrene) // [X](https://x.com/0xhkrene_) // [WHATSAPP](https://wa.me/243971379450)
+[WEBSITE](https://hirwarene.xyz/) // [LINKEDIN](https://www.linkedin.com/in/hkrene) // [X](https://x.com/0xhkrene_) // [WHATSAPP](https://wa.me/243971379450) // [Telegram](https://t.me/hkrene) 
 
 </samp>
 
