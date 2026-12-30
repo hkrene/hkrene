@@ -8,10 +8,12 @@
 <code>PASSIONATE ABOUT PERFORMANCE • CLEAN CODE • SOLID ARCHITECTURE</code>
 <br>
 <code>BLOCKCHAIN ENTHUSIAST • AI INTEGRATION • USER EXPERIENCE</code>
+<br>
+<code>BUILDING SAAS PRODUCTS END TO END AND SHARING THE PROCESS IN PUBLIC</code>
 
 <br>
 
-[WEBSITE](https://hirwarene.xyz/) // [LINKEDIN](https://www.linkedin.com/in/hkrene) // [X](https://x.com/0xhkrene_) // [WHATSAPP](https://wa.me/243971379450) // [Telegram](https://t.me/hkrene) 
+[WEBSITE](https://akoder.xyz) // [GITHUB](https://github.com/hkrene) // [LINKEDIN](https://www.linkedin.com/in/hkrene) // [X](https://x.com/0Xhkrene) // [TELEGRAM](https://t.me/hkrene) // [WHATSAPP](https://wa.me/243971379450) // [EMAIL](mailto:hirwarene6@gmail.com)
 
 </samp>
 
@@ -19,7 +21,7 @@
 <br>
 
 <samp>
-TYPESCRIPT • NEXT.JS • ADONIS.JS • REACT NATIVE • POSTGRESQL • FIGMA
+TYPESCRIPT • JAVASCRIPT • NEXT.JS • REACT • TAILWIND CSS • SHADCN/UI • TRPC • PRISMA • BETTER-AUTH • ADONIS JS • AI SDK • CLAUDE • CURSOR • OPENCODE
 </samp>
 
 <br>
@@ -30,6 +32,7 @@ TYPESCRIPT • NEXT.JS • ADONIS.JS • REACT NATIVE • POSTGRESQL • FIGMA
   <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/-AdonisJS-5A45FF?style=for-the-badge&logo=adonisjs&logoColor=white" />
   <img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/-TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 </p>
 
 <br>
@@ -47,44 +50,72 @@ TYPESCRIPT • NEXT.JS • ADONIS.JS • REACT NATIVE • POSTGRESQL • FIGMA
 
 </div>
 
-### // SELECTED REPOS
+### // WORK — 2026
 
 <samp>
 
+**[J26 MULTISERVICES](https://www.j26-multiservices.com/)**
+> Travel and administrative assistance
+> A travel agency site for visas, travel support and administrative paperwork.
+
+**[BERAKAH BUSINESS](https://berakah-business.com/)**
+> Agricultural transformation across Africa
+> A business site for Berakah, an agribusiness focused on transforming agriculture in Africa.
+
+**[CLEA](https://clea.up.railway.app/)**
+> School management SaaS in DR Congo
+> A school management platform that helps schools in DR Congo handle students, classes, staff and daily operations from one place.
+
+**[PAUVIN EATS](https://akoder.xyz/project/pauvin-eats)**
+> Food ordering and delivery in Katanga
+> A mobile app for ordering food and tracking delivery across Katanga, DR Congo.
+
+**[WEZALABS](https://wezalabs.vercel.app/)**
+> AI implementation studio for service businesses
+> Automated systems for lead capture, CRM workflows, client onboarding, and daily operations.
+> [Source code](https://github.com/hkrene/wezalabs)
+
+**[RAMANI KARIAKOO](https://kariakoo-map.vercel.app/)**
+> Interactive map of Kariakoo, Dar es Salaam
+> An open-source, no-sign-in web app that finds where goods are sold by product name, with street results, in-app directions, and Google Maps links.
+> [Source code](https://github.com/hkrene/kariakoo)
+
+</samp>
+
+<br>
+
+### // WORK — 2025
+
+<samp>
 
 **[COINLECT ACADEMY](https://coinlect.org)**
-> Crypto Education Platform
-> High-performance educational infrastructure for blockchain analytics and market tracking.
+> Crypto and Web3 education for Francophone Africa
+> A learning platform that teaches crypto, blockchain and Web3 to Francophone African communities.
+> [Source code](https://github.com/hkrene/coinlect-)
 
-**[TECHLAYHUB](https://techlayhub.com)**
-> Software Development Agency
-> Scalable digital presence for professional engineering services and portfolio management.
+**[DÉBORA KAYEMBE PORTFOLIO](https://deborakayembe.netlify.app/)**
+> Official portfolio for a human rights lawyer
+> A personal portfolio for Débora Kayembe, sharing her work as a lawyer, linguist and activist.
 
-**[DEBORAHKAYEMBE PORTFOLIO](https://deborahkayembe.netlify.app)**
-> Professional Portfolio
-> Dedicated digital platform for the English lecturer and Congolese activist. 
-> Designed to highlight international impact, human rights advocacy, and academic excellence.
+</samp>
 
-**[MOBILE SERVICE](https://mobileservice.netlify.app/)**
-> Service Platform
-> Modern, responsive interface for phone repair services, focused on seamless user booking and service presentation.
+<br>
 
-**[DISTRIBUTION & STOCK ERP](https://github.com/hkrene)**
-> Enterprise Resource Planning
-> Robust management system for supermarkets, boutiques, and pharmacies. 
-> Features supply chain automation and real-time inventory synchronization.
+### // WORK — 2024
 
-**[SMART CARD SCANNER](https://listup-sad.vercel.app)**
-> IoT Attendance App
-> Advanced QR/Smart-card retrieval system with real-time logging via Google Sheets database.
+<samp>
 
-**[PHARMA SOFTWARE](https://github.com/hkrene/pharma-software)**
-> Healthcare Management
-> Scalable backend for pharmaceutical oversight with granular role-based access control.
+**[DZ-GROUP MANAGEMENT](https://www.dz-groupe.app)**
+> Multi-department business management platform
+> A private company app for pharmacy, automobile spare parts, mercerie, pressing, and stock across branches country-wide.
 
-**[X CLONE](https://github.com/hkrene/x-clone)**
-> Social Architecture
-> Open-source Twitter implementation utilizing AdonisJS 6 and PostgreSQL for real-time feed logic.
+**[PHARMADESK](https://akoder.xyz/project/pharmadesk)**
+> Standalone pharmacy management software
+> An independent pharmacy management system for inventory, batches, expiry alerts, prescriptions, and counter sales.
+
+**[MOBILE SERVICES](https://mobileservices.netlify.app)**
+> Phone repair business website in Lubumbashi
+> A website for a phone repair shop in Lubumbashi, presenting its repair services, supported devices, and contact details.
 
 </samp>
 
