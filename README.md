@@ -117,6 +117,10 @@ TYPESCRIPT • JAVASCRIPT • NEXT.JS • REACT • TAILWIND CSS • SHADCN/UI �
 > Phone repair business website in Lubumbashi
 > A website for a phone repair shop in Lubumbashi, presenting its repair services, supported devices, and contact details.
 
+**[TECHLAY HUB](https://techlayhub.com)**
+> Software development agency in Lubumbashi, DRC
+> A French-first website for Techlayhub, a Lubumbashi-based software development agency building showcase sites, web apps, mobile apps, and SaaS products for startups.
+
 </samp>
 
 <br>
