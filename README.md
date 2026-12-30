@@ -13,7 +13,7 @@
 
 <br>
 
-[WEBSITE](https://akoder.xyz) // [GITHUB](https://github.com/hkrene) // [LINKEDIN](https://www.linkedin.com/in/hkrene) // [X](https://x.com/0Xhkrene) // [TELEGRAM](https://t.me/hkrene) // [WHATSAPP](https://wa.me/243971379450) // [EMAIL](mailto:hirwarene6@gmail.com)
+[WEBSITE](https://akoder.xyz) // [LINKEDIN](https://www.linkedin.com/in/hkrene) // [X](https://x.com/0Xhkrene) // [TELEGRAM](https://t.me/hkrene) // [WHATSAPP](https://wa.me/243971379450) // [EMAIL](mailto:hirwarene6@gmail.com)
 
 </samp>
 
