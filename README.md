@@ -93,6 +93,10 @@ TYPESCRIPT • JAVASCRIPT • NEXT.JS • REACT • TAILWIND CSS • SHADCN/UI �
 > A learning platform that teaches crypto, blockchain and Web3 to Francophone African communities.
 > [Source code](https://github.com/hkrene/coinlect-)
 
+**[DZ-GROUP MANAGEMENT](https://www.dz-groupe.app)**
+> Multi-department business management platform
+> A private company app for pharmacy, automobile spare parts, mercerie, pressing, and stock across branches country-wide.
+
 **[DÉBORA KAYEMBE PORTFOLIO](https://deborakayembe.netlify.app/)**
 > Official portfolio for a human rights lawyer
 > A personal portfolio for Débora Kayembe, sharing her work as a lawyer, linguist and activist.
@@ -104,10 +108,6 @@ TYPESCRIPT • JAVASCRIPT • NEXT.JS • REACT • TAILWIND CSS • SHADCN/UI �
 ### // WORK — 2024
 
 <samp>
-
-**[DZ-GROUP MANAGEMENT](https://www.dz-groupe.app)**
-> Multi-department business management platform
-> A private company app for pharmacy, automobile spare parts, mercerie, pressing, and stock across branches country-wide.
 
 **[PHARMADESK](https://hirwarene.xyz/project/pharmadesk)**
 > Standalone pharmacy management software
