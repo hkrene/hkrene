@@ -109,7 +109,7 @@ TYPESCRIPT • JAVASCRIPT • NEXT.JS • REACT • TAILWIND CSS • SHADCN/UI �
 > Multi-department business management platform
 > A private company app for pharmacy, automobile spare parts, mercerie, pressing, and stock across branches country-wide.
 
-**[PHARMADESK](https://akoder.xyz/project/pharmadesk)**
+**[PHARMADESK](https://hirwarene.xyz/project/pharmadesk)**
 > Standalone pharmacy management software
 > An independent pharmacy management system for inventory, batches, expiry alerts, prescriptions, and counter sales.
 
